@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0"><!--モバイル、レスポンシブ対応-->
+        <title>気分記録</title>
+        <link rel ="preconnect" href="https://fonts.gstatic.com">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet"><!--Googleフォントの読み込み-->
+        <link rel="stylesheet" href="healthcare.css">
+    </head>
+    <body>
+        <div class="container">
+
+            <h1>気分記録</h1>
+
+            <form class="form-health">
+            <!--日付 -->
+                <div class="form-group">
+                    <label for="date">日付</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <!--気分-->
+                <div class="form-group">
+                    <!--フォームの見出し-->
+                    <label for="mental">今日の気分</label>
+                    <select name="mental" id="mental" size="1" required>
+                        <option value="">選択してください</option>
+                        <option>とても良い</option>
+                        <option>良い</option>
+                        <option>普通</option>
+                        <option>少しつらい</option>
+                        <option>つらい</option>
+                    </select>
+                </div>
+
+                <!--コメント-->
+                <div class="form-group">
+                    <label for="comment">今日の出来事や吐き出したいことを書いてね</label>
+                    <textarea name="comment" id="comment" placeholder="今日の出来事や吐き出したいことを書いてね"></textarea>
+                    <!--placeholder文字の色を薄くする-->
+                </div>
+
+                <!--送信ボタン-->
+                <button type="submit" class="btn">記録する</button>
+            </form>
+        </div>   
+        <script src="healthcare.js"></script>
+    </body>
+</html>

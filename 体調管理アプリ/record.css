@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    padding: 10px;
+    font-family: 'Roboto', 'Noto Sans JP', sans-serif;
+    /*background: #eef4ff;*/
+    background:linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)),
+    url(health-background.jpg);/*画像を透けさせる*/
+    background-size: cover;/*ページ全体の画像を表示*/
+    background-attachment: fixed;/*スクロールしても位置の固定*/    
+    background-position: center;/*中心に*/
+    box-sizing: border-box;/*width に padding と border を含めるようになる*/
+}
+
+.container {
+    max-width: 500px;
+    margin: 10px auto;
+    padding: 15px;
+    background: #ffffffcc;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.container h1{
+    text-align: center;
+}
+
+.calendar-nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.result-box {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8f8f8;
+    border-radius: 6px;
+    min-height: 60px;
+    color: #333;
+}
+
+.calendar-table {
+    margin:0 auto;
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; /* ←列幅を均等にする */
+}
+
+.calendar-table th,
+.calendar-table td {
+    width: 14.28%;          /* 7列で均等 (100 / 7) */
+    height: 35px;
+    text-align: center;     /* ←文字を中央寄せ */
+    vertical-align: middle; /* ←上下中央 */
+    padding: 3px;
+}
+
+.day-cell {
+    cursor: pointer;
+}
+
+/* クリックしやすく、ホバーも見やすくなる */
+.day-cell:hover {
+    background-color: #eef;
+    border-radius: 4px;
+}
+
+.form-group{
+    margin-bottom: 20px;/*要素の外側(フォーム要素)の下の余白を20pxあける*/
+}
+
+label{
+    display: block;/*labelを行全体(横幅いっぱい)のブロック要素にする、これをすると入力欄が下にきて段落上に整列する,
+    これをしないとlabelとinputが横並びになる可能性がある*/
+    font-weight: bold;/*文字を太くする*/
+    color: #222;/*グレーにする*/
+    margin-bottom: 10px;/*10px分下に余白をあける*/
+}
+
+textarea{
+    height: 120px;/*テキストエリアの高さを100pxにする*/
+    resize: vertical;/*高さだけを変更できるようにする*/
+}
+input,select,textarea{
+    width: 100%;/*親要素.containerに横幅を合わせる*/
+    padding: 12px;/*余白を12pxに*/
+    font-size: 16px;/*文字サイズを16pxに*/
+    border: 1px solid #ccc;/*ボーダー(囲みを#cccグレーでつける)*/
+    box-sizing: border-box;/*width に padding と border を含めるようになる*/
+    background: rgba(255, 255, 255, 0.8);/*入力欄を半透明に*/
+    border-radius: 6px;/*角を丸くする*/
+}   
+
+.btn{
+    width: 100%;/*横幅100%*/
+    padding: 12px;/*余白12px*/
+    color: #fff;/*文字白色*/
+    background: #4e8ef7;/*背景青*/
+    font-size: 16px;/*文字の大きさ16px*/
+    margin-top: 10px;/*上の余白10px*/
+    border: none;/*ボーダーを消す*/
+    border-radius: 6px;/*6pxの丸みを帯びたボーダーをつける(角を丸くする)*/
+    cursor: pointer;/*カーソル合わせたとき変化するマウスクリックするため*/
+}
+
+.btn:hover{
+    opacity: 0.9;/*マウス操作時ボタンの不透明度を上げる*/
+}
+
+.btn:focus{
+    opacity:0.9;/*キーボード操作時にボタンの不透明度を上げる*/
+}
+
+.month-btn{
+    padding:10px 16px;
+    font-size:16px;
+    background-color:rgba(255, 255, 255, 0.8);
+    border: none;/*ボーダーを消す*/
+    border-radius: 6px;/*6pxの丸みを帯びたボーダーをつける(角を丸くする)*/
+    cursor: pointer;/*カーソル合わせたとき変化するマウスクリックするため*/
+}
+.month-btn:hover{
+    background-color:#f0f0f0;
+}
+.month-btn:focus{
+    background-color:#f0f0f0;
+}
+.edit-btn,
+.delete-btn{
+    margin-top:10px;
+    width:45%;
+    color: #fff;/*文字白色*/
+    padding:10px 16px;
+    font-size:16px;
+    border: none;/*ボーダーを消す*/
+    border-radius: 6px;/*6pxの丸みを帯びたボーダーをつける(角を丸くする)*/
+    cursor: pointer;/*カーソル合わせたとき変化するマウスクリックするため*/
+}
+.edit-btn{
+    background: #4e8ef7;/*背景青*/
+}
+.delete-btn{
+      background: #ff0000;/*背景赤*/
+}

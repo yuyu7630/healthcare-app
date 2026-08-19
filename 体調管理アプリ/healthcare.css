@@ -1,0 +1,103 @@
+body{
+    margin:0;
+    padding:20px;
+    background:linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),
+    url(health-background.jpg);/*画像を透けさせる*/
+    background-size: cover;/*ページ全体の画像を表示*/
+    background-attachment: fixed;/*スクロールしても位置の固定*/    
+    background-position: center;/*中心に*/
+    font-family: 'Roboto', 'Noto Sans JP', sans-serif;/*fontを指定する*/
+    box-sizing: border-box;/*width に padding と border を含めるようになる*/
+}
+
+.container{
+    max-width: 500px;/*要素の最大値を500px*/
+    width: 90%;/*画面幅の90%を基本にする*/
+    min-width: 280px; /* 小さいスマホでも潰れない */    
+    margin: 30px auto;/*上下余白30px、左右中央揃えにする*/
+    padding: 30px;/*要素の中の余白30px;*/
+    border-radius: 12px;/*角を丸くする*/
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);/*container部分(form)に影をつける*/
+    background: rgba(255, 255, 255, 0.6); /* 背景を半透明に */
+    backdrop-filter: blur(8px); /* 背景をぼかして馴染ませる */
+    box-sizing: border-box;/*width に padding と border を含めるようになる*/
+}
+ 
+h1{
+    text-align: center;/*テキストを真ん中に*/
+    font-size: 30px;/*文字のサイズを30pxに*/
+    color: #222;/*文字のカラーを#333グレーに*/
+}
+
+.form-group{
+    margin-bottom: 20px;/*要素の外側(フォーム要素)の下の余白を20pxあける*/
+}
+
+label{
+    display: block;/*labelを行全体(横幅いっぱい)のブロック要素にする、これをすると入力欄が下にきて段落上に整列する,
+    これをしないとlabelとinputが横並びになる可能性がある*/
+    font-weight: bold;/*文字を太くする*/
+    color: #222;/*グレーにする*/
+    margin-bottom: 10px;/*10px分下に余白をあける*/
+}
+
+textarea{
+    height: 100px;/*テキストエリアの高さを100pxにする*/
+    resize: vertical;/*高さだけを変更できるようにする*/
+}
+input,select,textarea{
+    width: 100%;/*親要素.containerに横幅を合わせる*/
+    padding: 12px;/*余白を12pxに*/
+    font-size: 16px;/*文字サイズを16pxに*/
+    border: 1px solid #ccc;/*ボーダー(囲みを#cccグレーでつける)*/
+    box-sizing: border-box;/*width に padding と border を含めるようになる*/
+    background: rgba(255, 255, 255, 0.8);/*入力欄を半透明に*/
+    border-radius: 6px;/*角を丸くする*/
+}   
+
+.btn{
+    width: 100%;/*横幅100%*/
+    padding: 12px;/*余白12px*/
+    color: #fff;/*文字白色*/
+    background: #4e8ef7;/*背景青*/
+    font-size: 16px;/*文字の大きさ16px*/
+    margin-top: 10px;/*上の余白10px*/
+    border: none;/*ボーダーを消す*/
+    border-radius: 6px;/*6pxの丸みを帯びたボーダーをつける(角を丸くする)*/
+    cursor: pointer;/*カーソル合わせたとき変化するマウスクリックするため*/
+}
+
+.btn:hover{
+    opacity: 0.9;/*マウス操作時ボタンの不透明度を上げる*/
+}
+
+.btn:focus{
+    opacity:0.9;/*キーボード操作時にボタンの不透明度を上げる*/
+}
+
+::placeholder {
+    color: #7a7a7a;/*薄く表示されている案内文字、1文字以上入力すると消える*/
+}
+
+@media (max-width: 420px){
+    .container { 
+        width: 95%;/*横幅を95%に*/
+        padding: 10px; /*containerの中の余白を10pxに*/
+        margin: 80px auto 20px auto; /*containerの外側の余白、上80px、下20px、左右は自動に*/
+    }
+
+    h1 { 
+        font-size: 20px;/*見出しを少し小さく*/ 
+    }
+
+    input,select,textarea,.btn{
+        font-size: 14px;/*フォームやボタンの文字も小さく*/
+    }
+
+    body{
+        padding:0 10px;
+        background-attachment: scroll; /* 固定を解除してスクロールに変更 */
+        background-size: cover; /* 背景を画面全体に拡大 */
+        background-position: center; /* 中央に配置 */
+    }
+}

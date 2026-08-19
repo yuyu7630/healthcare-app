@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="listmonth.css">
+    <title>一覧表示</title>
+
+    <!--Googleフォント読み込み-->
+    <link rel ="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet"><!--Googleフォントの読み込み-->
+    
+  </head>
+  
+  <body>
+    <div class="container">
+      <h1>一覧表示</h1>
+
+      <div class="container-month">
+
+        <div class="calendar-nav">
+          <button id="prev-month" class="month-btn">◀ 前の月</button>
+
+          <h2 id="calendar-title"></h2>
+
+          <button id="next-month" class="month-btn">次の月 ▶</button>
+        </div>
+      </div>
+
+      <div class="container-share">
+        <button id="share" class="share-btn">共有</button>
+      </div>
+
+      <div class="container-card">
+          <div id="result" class="result-box">
+          </div>
+      </div>
+      <!--javascriptの読み込み-->
+      <!--defar-> HTML読み込み後に実行されるので安全-->
+      <script src="listmonth.js" defer></script>
+    </div>
+  </body>
+</html>

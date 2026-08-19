@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>記録確認</title>
+
+    <!--Googleフォント読み込み-->
+    <link rel ="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet"><!--Googleフォントの読み込み-->
+    
+    <!--カレンダーのスタイルを適用-->
+    <link rel="stylesheet" href="record.css">
+  </head>
+  
+  <body>
+    <div class="container">
+      <h1>記録確認</h1>
+
+    <div class="calendar-nav">
+      <button id="prev-month" class="month-btn">◀ 前の月</button>
+
+      <h2 id="calendar-title"></h2>
+
+      <button id="next-month" class="month-btn">次の月 ▶</button>
+    </div>
+    
+      <!--カレンダーを表示するエリア-->
+      <div id="calendar"></div>
+
+      <!--選択した日の記録を表示するエリア-->
+      <div id="result" class="result-box">
+        日付を選択してください   
+      </div>
+    </div>
+
+    <!--javascriptの読み込み-->
+    <!--defar-> HTML読み込み後に実行されるので安全-->
+    <script src="record.js" defer></script>
+  </body>
+</html>

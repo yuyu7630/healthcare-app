@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+    letter-spacing: 0.05em;
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', 'Noto Sans JP', sans-serif;
+    color: #333;
+    background-color: #f7f9f8;
+}
+
+
+/* ヘッダー */
+
+.header {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.header h1 {
+    margin: 0 0 10px;
+    font-size: 28px;
+}
+
+.header p {
+    margin: 0;
+    font-size: 16px;
+}
+
+
+/* メイン */
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+
+/* ウェルカム */
+
+.welcome {
+    padding: 40px 20px;
+    margin-bottom: 50px;
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 12px;
+}
+
+.welcome h2 {
+    margin-top: 0;
+    font-size: 24px;
+}
+
+.welcome p {
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+
+/* メインボタン */
+
+.main-button {
+    display: inline-block;
+    padding: 14px 35px;
+    color: #ffffff;
+    background-color: #6fa88f;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-button:hover {
+    opacity: 0.8;
+}
+
+
+/* メニュー */
+
+.menu h2 {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+
+/* メニューカード */
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.menu-card {
+    padding: 25px;
+    color: #333;
+    background-color: #ffffff;
+    border-radius: 12px;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: 0.2s;
+}
+
+.menu-card h3 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.menu-card p {
+    margin-bottom: 0;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.menu-card:hover {
+    transform: translateY(-3px);
+}
+
+
+/* フッター */
+
+footer {
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 13px;
+    background-color: #ffffff;
+}
+
+
+/* スマートフォン */
+
+@media screen and (max-width: 600px) {
+
+    main {
+        padding: 30px 15px;
+    }
+
+    .welcome {
+        padding: 30px 15px;
+    }
+
+    .welcome h2 {
+        font-size: 20px;
+    }
+
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+}

@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    padding: 10px;
+    font-family: 'Roboto', 'Noto Sans JP', sans-serif;
+    /*background: #eef4ff;*/
+    background:linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)),
+    url(health-background.jpg);/*画像を透けさせる*/
+    background-size: cover;/*ページ全体の画像を表示*/
+    background-attachment: fixed;/*スクロールしても位置の固定*/    
+    background-position: center;/*中心に*/
+    box-sizing: border-box;/*width に padding と border を含めるようになる*/
+}
+
+.container {
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 10px;
+    max-width:1500px;
+}
+
+.container h1{
+    text-align:center;
+}
+
+.month-btn{
+    padding:10px 16px;
+    font-size:16px;
+    background-color:rgba(255, 255, 255, 0.8);
+    border: none;/*ボーダーを消す*/
+    border-radius: 6px;/*6pxの丸みを帯びたボーダーをつける(角を丸くする)*/
+    cursor: pointer;/*カーソル合わせたとき変化するマウスクリックするため*/
+}
+
+.month-btn:hover
+{
+    background-color:#f0f0f0;
+}
+
+.month-btn:focus
+{
+    background-color:#f0f0f0;
+}
+
+.calendar-nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.summary-card {
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.82);
+    border-left: 4px solid #5da8d1;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(70, 90, 100, 0.08);
+}
+
+.summary-card.good { border-left-color: #70b987; }
+.summary-card.attention { border-left-color: #e98b8b; }
+
+.summary-label, .summary-note {
+    display: block;
+    color: #59656b;
+    font-size: 13px;
+}
+
+.summary-card strong {
+    display: block;
+    margin: 6px 0 2px;
+    color: #26343a;
+    font-size: 25px;
+}
+
+.charts {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr);
+    gap: 18px;
+}
+
+.chart-panel {
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.82);
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(70, 90, 100, 0.08);
+}
+
+.chart-panel h3 {
+    margin: 0 0 12px;
+    color: #34444b;
+    font-size: 17px;
+}
+
+.chart-container {
+    position: relative;
+    height: 360px;
+}
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        padding: 10px;
+    }
+
+    .month-btn {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .summary { grid-template-columns: repeat(2, 1fr); }
+    .charts { grid-template-columns: 1fr; }
+    .chart-container { height: 280px; }
+
+}
+
+

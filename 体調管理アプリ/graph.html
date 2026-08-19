@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="graph.css">
+    <title>グラフ</title>
+
+    <!--Googleフォント読み込み-->
+    <link rel ="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet"><!--Googleフォントの読み込み-->
+    
+  </head>
+  <body>
+    <div class="container">   
+      <h1>気分の推移</h1>
+      <div class="container-month">
+        <div class="calendar-nav">
+          <button id="prev-month" class="month-btn">◀ 前の月</button>
+          <h2 id="calendar-title"></h2>
+          <button id="next-month" class="month-btn">次の月 ▶</button>
+        </div>
+      </div>
+
+      <section class="summary" aria-label="月間サマリー">
+        <div class="summary-card">
+          <span class="summary-label">記録日数</span>
+          <strong id="recorded-days">0日</strong>
+        </div>
+        <div class="summary-card">
+          <span class="summary-label">平均気分</span>
+          <strong id="average-score">--</strong>
+          <span id="average-label" class="summary-note">記録なし</span>
+        </div>
+        <div class="summary-card good">
+          <span class="summary-label">好調な日</span>
+          <strong id="good-days">0日</strong>
+          <span class="summary-note">「良い」以上</span>
+        </div>
+        <div class="summary-card attention">
+          <span class="summary-label">注意が必要な日</span>
+          <strong id="attention-days">0日</strong>
+          <span class="summary-note">「少しつらい」以下</span>
+        </div>
+      </section>
+
+      <section class="charts" aria-label="気分の分析グラフ">
+        <div class="chart-panel chart-panel-wide">
+          <h3>日ごとの気分</h3>
+          <div class="chart-container"><canvas id="mentalChart"></canvas></div>
+        </div>
+        <div class="chart-panel chart-panel-small">
+          <h3>気分の内訳</h3>
+          <div class="chart-container"><canvas id="moodBreakdownChart"></canvas></div>
+        </div>
+      </section>
+      <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    </div>
+      <!--javascriptの読み込み-->
+      <!--defar-> HTML読み込み後に実行されるので安全-->
+      <script src="graph.js" defer></script>
+  </body>
+  </html>
