@@ -107,6 +107,72 @@ body {
     flex-direction:column;
 }
 
+/* サイドバーを開くボタン */
+.menu-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 1000;
+
+    padding: 8px 12px;
+    font-size: 24px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* サイドバー */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+
+    width: 250px;
+    height: 100vh;
+    padding: 70px 20px 20px;
+
+    background-color: #ffffff;
+
+    /* 最初は画面の外に隠しておく */
+    transform: translateX(-100%);
+
+    /* 開くときにゆっくり動かす */
+    transition: transform 0.3s ease;
+}
+
+
+/* サイドバーが開いている状態 */
+.sidebar.open {
+    transform: translateX(0);
+}
+
+
+/* サイドバーのタイトル */
+.sidebar h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+
+/* サイドバーのリンク */
+.sidebar a {
+    display: block;
+
+    padding: 15px 10px;
+
+    color: #333;
+    text-decoration: none;
+}
+
+
+/* リンクにマウスを合わせたとき */
+.sidebar a:hover {
+    background-color: #f0f0f0;
+}
+
 @media screen and (max-width: 600px) {
     #result {
         grid-template-columns: 1fr;

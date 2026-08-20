@@ -13,10 +13,19 @@
   </head>
   
   <body>
-    <header class="header">
-      <h1>健康管理アプリ</h1>
-      <p>毎日の健康を管理しよう</p>
-    </header>
+      <!-- サイドバーを開くボタン -->
+    <button id="menu-btn" class="menu-btn">☰</button>
+
+    <!-- サイドバー -->
+    <nav id="sidebar" class="sidebar">
+      <h2>健康管理アプリ</h2>
+
+      <a href="index.html">🏠 トップ</a>
+      <a href="healthcare.html">📝 記録する</a>
+      <a href="record.html">📅 カレンダー</a>
+      <a href="listmonth.html">📋 月ごとの一覧</a>
+      <a href="graph.html">📊 気分の推移</a>
+    </nav>
 
     <main>
       <section class="welcome">
@@ -65,6 +74,8 @@
         <p>&copy; 2026 健康管理アプリ</p>
     </footer>
 
+    <script src="toppage.js" defer></script>
+    
   </body>
 
 </html>

@@ -53,7 +53,14 @@ input,select,textarea{
     box-sizing: border-box;/*width に padding と border を含めるようになる*/
     background: rgba(255, 255, 255, 0.8);/*入力欄を半透明に*/
     border-radius: 6px;/*角を丸くする*/
-}   
+}
+
+/* 日付入力欄が画面からはみ出さないようにする */
+input[type="date"] {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
 
 .btn{
     width: 100%;/*横幅100%*/
@@ -79,6 +86,72 @@ input,select,textarea{
     color: #7a7a7a;/*薄く表示されている案内文字、1文字以上入力すると消える*/
 }
 
+/* サイドバーを開くボタン */
+.menu-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 1000;
+
+    padding: 8px 12px;
+    font-size: 24px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* サイドバー */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+
+    width: 250px;
+    height: 100vh;
+    padding: 70px 20px 20px;
+
+    background-color: #ffffff;
+
+    /* 最初は画面の外に隠しておく */
+    transform: translateX(-100%);
+
+    /* 開くときにゆっくり動かす */
+    transition: transform 0.3s ease;
+}
+
+
+/* サイドバーが開いている状態 */
+.sidebar.open {
+    transform: translateX(0);
+}
+
+
+/* サイドバーのタイトル */
+.sidebar h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+
+/* サイドバーのリンク */
+.sidebar a {
+    display: block;
+
+    padding: 15px 10px;
+
+    color: #333;
+    text-decoration: none;
+}
+
+
+/* リンクにマウスを合わせたとき */
+.sidebar a:hover {
+    background-color: #f0f0f0;
+}
+
 @media (max-width: 420px){
     .container { 
         width: 95%;/*横幅を95%に*/
@@ -100,4 +173,5 @@ input,select,textarea{
         background-size: cover; /* 背景を画面全体に拡大 */
         background-position: center; /* 中央に配置 */
     }
+
 }
