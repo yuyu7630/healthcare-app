@@ -167,6 +167,15 @@ input[type="date"] {
         font-size: 14px;/*フォームやボタンの文字も小さく*/
     }
 
+
+    /* スマートフォンの日付入力欄 */
+    input[type="date"] {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        font-size: 14px;
+    }
+    
     body{
         padding:0 10px;
         background-attachment: scroll; /* 固定を解除してスクロールに変更 */
